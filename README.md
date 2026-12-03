@@ -27,7 +27,6 @@ It is a server-rendered Spring Boot application: pages are built with Thymeleaf,
 - [Getting started](#getting-started)
 - [Configuration](#configuration)
 - [Project structure](#project-structure)
-- [Known limitations](#known-limitations)
 - [Documentation](#documentation)
 
 ## Features
@@ -185,15 +184,6 @@ src/main/resources/
 docs/demo.html   video demo page (GitHub Pages)
 DOCUMENTATION.html, Finora-Technical-Documentation.pdf   technical documentation
 ```
-
-## Known limitations
-
-- The dashboard and charts always show the current calendar month. There is no month picker yet.
-- Transactions and categories can be created and deleted, but not edited.
-- A category that still has transactions cannot be deleted until those transactions are removed, because the database keeps the link between them.
-- The transaction type is chosen separately from the category, so the app does not stop an expense from being filed under an income category.
-- The validation rules on the entities (positive amount, required category name) are not enforced on form submit, so the browser's `required` checks are the main input check.
-- There are no automated tests yet.
 
 ## Documentation
 
